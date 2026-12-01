@@ -149,4 +149,29 @@ De forma geral, o projeto apresenta uma estrutura semântica adequada, formulár
 
 ## Avaliação 2
 
-*Espaço reservado para a avaliação da segunda dupla*
+Avaliação em pares. Raphael Hanon
+
+Avaliação do Projeto
+
+Nota: 9,5/10
+
+O projeto apresenta uma boa organização e demonstra domínio dos principais conceitos de desenvolvimento Front-end.
+
+Pontos positivos:
+
+- Boa estruturação do HTML e utilização de tags semânticas.
+- CSS organizado, com identidade visual consistente.
+- Layout responsivo para diferentes dispositivos.
+- Utilização de JavaScript para interatividade e manipulação do DOM.
+- Aplicação de arrays, funções, condicionais e métodos de manipulação de dados.
+- Boa organização dos arquivos e documentação do projeto.
+
+Pontos a melhorar:
+
+- Aprimorar a acessibilidade do menu de navegação.
+- Melhorar a centralização e organização dos dados.
+- Substituir interações com "prompt()" por elementos visuais na própria página.
+
+Conclusão:
+
+O projeto apresenta excelente qualidade para um trabalho acadêmico, contemplando diferentes conceitos de HTML, CSS e JavaScript. Possui boa estrutura, funcionalidades e organização, demonstrando dedicação e conhecimento dos conteúdos estudados.
